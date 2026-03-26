@@ -35,6 +35,7 @@ export class ProjectsStore implements IProjectsStore {
   duplicatedValues: string[] = [];
   notFoundTechnologies: string[] = [];
   tableLink: string = "";
+  fileName: string = "";
   name = "";
   roles = "";
   education: string = "";
@@ -94,6 +95,13 @@ export class ProjectsStore implements IProjectsStore {
       this.notFoundTechnologies = [];
       this.nextId = 0;
       this.summary = {};
+      this.fileName = "";
+    });
+  };
+
+  setFileName = (name: string) => {
+    runInAction(() => {
+      this.fileName = name;
     });
   };
 

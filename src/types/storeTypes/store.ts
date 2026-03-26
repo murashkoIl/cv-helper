@@ -50,6 +50,7 @@ export interface IProjectsStore {
   roles: string;
   education: string;
   selfIntro: string;
+  fileName: string;
   projects: IProject[];
   summary: ISummaryField;
   hasCollisions: boolean;
@@ -59,6 +60,7 @@ export interface IProjectsStore {
   clearStore: () => void;
   addEmptyProject: () => void;
   addProject: (project: IProject) => void;
+  setFileName: (name: string) => void;
   setDate: (id: number, dates: string, range: number) => void;
   setTechnologies: (id: number, technologies: string) => void;
 }
